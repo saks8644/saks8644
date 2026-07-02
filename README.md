@@ -1,16 +1,104 @@
-## Hi there 👋
+# Hello World, I'm Saksham Balsane! ⚡
 
-<!--
-**saks8644/saks8644** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="left">
+  <img src="https://img.shields.io/badge/System%20Design-0284c7?style=for-the-badge&logo=codeforces&logoColor=white" />
+  <img src="https://img.shields.io/badge/Low--Level%20Systems-10b981?style=for-the-badge&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/Distributed%20Systems-f43f5e?style=for-the-badge&logo=go&logoColor=white" />
+</p>
 
-Here are some ideas to get you started:
+I am an Electrical & Electronics Engineering student at **ABV-IIITM** with a deep passion for understanding **how systems work under the hood**—from hardware registers and Real-Time Operating Systems (RTOS) to high-throughput web architectures and distributed P2P protocols. I enjoy solving low-level, algorithmic, and concurrency challenges.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Technical Competency Matrix
+
+<table>
+  <tr>
+    <td valign="top" width="33%">
+      <strong>💻 Systems & Languages</strong>
+      <ul>
+        <li>C / C++</li>
+        <li>Python</li>
+        <li>JavaScript / TypeScript</li>
+        <li>Bash / Shell Scripting</li>
+        <li>Assembly (x86 / ARM)</li>
+      </ul>
+    </td>
+    <td valign="top" width="33%">
+      <strong>🌐 Distributed & Web</strong>
+      <ul>
+        <li>Django / REST APIs</li>
+        <li>Node.js / Express</li>
+        <li>React.js / Vite</li>
+        <li>P2P Networking & Sockets</li>
+        <li>Smart Contracts (Solidity)</li>
+      </ul>
+    </td>
+    <td valign="top" width="33%">
+      <strong>💾 Databases & Tools</strong>
+      <ul>
+        <li>PostgreSQL / SQLite</li>
+        <li>Git / GitHub CI/CD</li>
+        <li>Playwright Automation</li>
+        <li>Docker / Containers</li>
+        <li>Linux / RTOS / Embedded</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🚀 Featured Engineering Projects
+
+#### 🐟 [MiroFish](https://github.com/saks8644/MiroFish)
+*A Simple and Universal Swarm Intelligence & Optimization Engine.*
+* **Core Concepts**: Swarm Heuristics, Multi-Agent Systems, Mathematical Modeling, Computational Complexity.
+* **Details**: Designed an optimization engine that simulates particle swarm and collective behaviors to solve complex multi-dimensional optimization problems.
+
+#### 🛡️ [Blinkit Dietary Assistant](https://github.com/saks8644/blinkit-dietary-assistant)
+*An AI-powered agentic checkout guard checking ingredients against medical conditions.*
+* **Core Concepts**: Multi-agent Orchestration, Web Scraping (DOM traversal), Headless Web Automation, REST APIs, PWA.
+* **Details**: Built a decoupled Django & React app that intercepts e-commerce purchases. Includes a headless Playwright automation queue that populates carts and retrieves checkout payment links via a Twilio/Meta WhatsApp webhook.
+
+#### 🔄 [Reconciliation Engine](https://github.com/saks8644/reconcilation-engine)
+*A high-throughput transaction and ledger reconciliation engine.*
+* **Core Concepts**: Data Consistency, Time Complexity optimization, Algorithmic Matching, Fail-safe Retries.
+* **Details**: Implemented a system in JavaScript/Node to parse, match, and reconcile dual-entry accounting ledgers, optimizing matching algorithms from $O(N^2)$ to $O(N)$ for high-volume transactions.
+
+#### 🤖 [Binance Futures Testnet Trading Bot](https://github.com/saks8644/binance-futures-testnet-trading-bot)
+*Automated, event-driven algorithmic trading bot.*
+* **Core Concepts**: Concurrency, WebSockets, Rate Limiting, State Machines, Thread Safety.
+* **Details**: Created an automated client for executing real-time futures orders on Binance, managing async market data streams and implementing order routing strategies.
+
+#### 📦 [PeerDrop](https://github.com/saks8644/peerdrop)
+*A peer-to-peer (P2P) local network file sharing and data delivery tool.*
+* **Core Concepts**: TCP/UDP Sockets, Peer Discovery, Packet Serialization, Flow Control.
+* **Details**: Programmed a decentralized P2P transport pipeline to transmit files directly between nodes in local areas without central server routing.
+
+#### 🎓 [Decentralize Scholarship](https://github.com/saks8644/decentralize-scholarship)
+*Consensus-based blockchain smart contracts for academic funding.*
+* **Core Concepts**: DApps, Smart Contracts, Consensus Algorithms, Cryptography.
+* **Details**: Developed a Solidity smart contract system to handle transparent allocation of academic funds, verified programmatically on-chain.
+
+---
+
+### 📊 GitHub Metrics & Insights
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=saks8644&show_icons=true&theme=tokyonight&count_private=true" alt="Saksham's GitHub Stats" width="48%"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saks8644&layout=compact&theme=tokyonight&langs_count=6" alt="Saksham's Top Languages" width="48%"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=saks8644&theme=tokyonight" alt="Saksham's Code Streak" width="97%"/>
+</p>
+
+---
+
+### 📬 Let's Connect!
+
+<p align="left">
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN" target="blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:YOUR_EMAIL@example.com" target="blank"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
