@@ -51,15 +51,25 @@ I am an Electrical & Electronics Engineering student at **ABV-IIITM** with a dee
 
 ### 🚀 Featured Engineering Projects
 
-#### 🐟 [MiroFish](https://github.com/saks8644/MiroFish)
-*A Simple and Universal Swarm Intelligence & Optimization Engine.*
-* **Core Concepts**: Swarm Heuristics, Multi-Agent Systems, Mathematical Modeling, Computational Complexity.
-* **Details**: Designed an optimization engine that simulates particle swarm and collective behaviors to solve complex multi-dimensional optimization problems.
+#### 📦 [PeerDrop](https://github.com/saks8644/peerdrop)
+*A peer-to-peer (P2P) local network file sharing and data delivery tool.*
+* **Core Concepts**: TCP/UDP Sockets, Peer Discovery, Packet Serialization, Flow Control.
+* **Details**: Programmed a decentralized P2P transport pipeline to transmit files directly between nodes in local areas without central server routing.
+
+#### 🎓 [Decentralize Scholarship](https://github.com/saks8644/decentralize-scholarship)
+*Consensus-based blockchain smart contracts for academic funding.*
+* **Core Concepts**: DApps, Smart Contracts, Consensus Algorithms, Cryptography.
+* **Details**: Developed a Solidity smart contract system to handle transparent allocation of academic funds, verified programmatically on-chain.
 
 #### 🛡️ [Blinkit Dietary Assistant](https://github.com/saks8644/blinkit-dietary-assistant)
 *An AI-powered agentic checkout guard checking ingredients against medical conditions.*
 * **Core Concepts**: Multi-agent Orchestration, Web Scraping (DOM traversal), Headless Web Automation, REST APIs, PWA.
 * **Details**: Built a decoupled Django & React app that intercepts e-commerce purchases. Includes a headless Playwright automation queue that populates carts and retrieves checkout payment links via a Twilio/Meta WhatsApp webhook.
+
+#### 🐟 [MiroFish](https://github.com/saks8644/MiroFish)
+*A Simple and Universal Swarm Intelligence & Optimization Engine.*
+* **Core Concepts**: Swarm Heuristics, Multi-Agent Systems, Mathematical Modeling, Computational Complexity.
+* **Details**: Designed an optimization engine that simulates particle swarm and collective behaviors to solve complex multi-dimensional optimization problems.
 
 #### 🔄 [Reconciliation Engine](https://github.com/saks8644/reconcilation-engine)
 *A high-throughput transaction and ledger reconciliation engine.*
@@ -70,16 +80,6 @@ I am an Electrical & Electronics Engineering student at **ABV-IIITM** with a dee
 *Automated, event-driven algorithmic trading bot.*
 * **Core Concepts**: Concurrency, WebSockets, Rate Limiting, State Machines, Thread Safety.
 * **Details**: Created an automated client for executing real-time futures orders on Binance, managing async market data streams and implementing order routing strategies.
-
-#### 📦 [PeerDrop](https://github.com/saks8644/peerdrop)
-*A peer-to-peer (P2P) local network file sharing and data delivery tool.*
-* **Core Concepts**: TCP/UDP Sockets, Peer Discovery, Packet Serialization, Flow Control.
-* **Details**: Programmed a decentralized P2P transport pipeline to transmit files directly between nodes in local areas without central server routing.
-
-#### 🎓 [Decentralize Scholarship](https://github.com/saks8644/decentralize-scholarship)
-*Consensus-based blockchain smart contracts for academic funding.*
-* **Core Concepts**: DApps, Smart Contracts, Consensus Algorithms, Cryptography.
-* **Details**: Developed a Solidity smart contract system to handle transparent allocation of academic funds, verified programmatically on-chain.
 
 ---
 
