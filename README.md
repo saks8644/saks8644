@@ -86,6 +86,11 @@ I am an Electrical & Electronics Engineering student at **ABV-IIITM** with a dee
 ### 📊 GitHub Metrics & Insights
 
 <p align="center">
+  <!-- Dynamic Radar Chart from GitHub Profile Summary Cards -->
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=saks8644&theme=github_dark" alt="Saksham's Activity Radar" width="480px"/>
+</p>
+
+<p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=saks8644&show_icons=true&theme=tokyonight&count_private=true" alt="Saksham's GitHub Stats" width="48%"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saks8644&layout=compact&theme=tokyonight&langs_count=6" alt="Saksham's Top Languages" width="48%"/>
 </p>
